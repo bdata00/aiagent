@@ -1,0 +1,73 @@
+
+1. AI Agent cho Bộ phận Sale
+Mục tiêu: Tăng năng suất và hiệu quả bán hàng.
+Chức năng chi tiết:
+•	Gợi ý khách hàng tiềm năng (Lead Scoring & Enrichment).
+•	Tự động hoá gửi email, follow-up.
+•	Phân tích lịch sử bán hàng để tối ưu quy trình sale.
+•	Tạo và tối ưu script telesale hoặc meeting proposal.
+•	Dự đoán doanh thu và hiệu suất bán hàng.
+•	Tổng hợp & phân tích thông tin đối thủ cạnh tranh.
+________________________________________
+2. AI Agent cho Bộ phận Marketing
+Mục tiêu: Tăng hiệu quả chiến dịch marketing, cá nhân hoá trải nghiệm khách hàng.
+Chức năng chi tiết:
+•	Tạo nội dung (content) cho social media, email, blog, landing page.
+•	Phân tích xu hướng thị trường và hành vi khách hàng.
+•	Tối ưu hóa quảng cáo (Google Ads, Facebook Ads).
+•	Đề xuất chiến dịch marketing đa kênh.
+•	Theo dõi hiệu suất chiến dịch & tạo báo cáo tự động.
+________________________________________
+3. AI Agent cho Bộ phận Business Analysis (BA)
+Mục tiêu: Hỗ trợ phân tích yêu cầu, tạo tài liệu và tương tác với khách hàng.
+Chức năng chi tiết:
+•	Chuyển đổi nội dung cuộc họp thành tài liệu yêu cầu (BRD, SRS...).
+•	Tạo mockup sơ bộ từ yêu cầu đầu vào.
+•	Tự động tổng hợp & phân tích feedback khách hàng.
+•	Gợi ý use case & user stories dựa trên yêu cầu.
+•	Hỗ trợ soạn thảo các tài liệu nghiệp vụ nhanh chóng.
+________________________________________
+4. AI Agent cho Bộ phận Testing / QA
+Mục tiêu: Tăng tốc độ và hiệu quả kiểm thử phần mềm.
+Chức năng chi tiết:
+•	Tự động sinh test case từ yêu cầu người dùng.
+•	Đề xuất kịch bản kiểm thử theo luồng người dùng.
+•	Phân tích log & báo cáo lỗi.
+•	Tự động hoá kiểm thử (API, UI, Integration).
+•	Phân tích mức độ bao phủ kiểm thử (Test coverage analysis).
+________________________________________
+5. AI Agent cho Bộ phận UI/UX Design
+Mục tiêu: Nâng cao trải nghiệm người dùng và rút ngắn vòng đời thiết kế.
+Chức năng chi tiết:
+•	Gợi ý wireframe/UI mẫu dựa trên mô tả người dùng.
+•	Phân tích hành vi người dùng để cải thiện UX.
+•	Tạo nội dung UX writing (onboarding, hướng dẫn...).
+•	Kiểm tra tính nhất quán UI/UX theo guideline.
+•	Hỗ trợ A/B testing ý tưởng thiết kế.
+________________________________________
+6. AI Agent cho Bộ phận HR
+Mục tiêu: Tối ưu quy trình tuyển dụng, đào tạo và giữ chân nhân sự.
+Chức năng chi tiết:
+•	Lọc CV & đề xuất ứng viên phù hợp.
+•	Tạo JD, thư mời phỏng vấn, bài test kỹ năng.
+•	Phân tích dữ liệu nhân sự (vắng mặt, hiệu suất, nghỉ việc...).
+•	Đề xuất chương trình đào tạo cá nhân hoá.
+•	Chatbot hỗ trợ nhân viên nội bộ (chính sách, phúc lợi...).
+________________________________________
+7. AI Agent cho Bộ phận Kế Toán
+Mục tiêu: Tự động hóa nghiệp vụ kế toán và dự báo tài chính.
+Chức năng chi tiết:
+•	Tự động nhập liệu từ hoá đơn, chứng từ.
+•	Phân loại giao dịch & đối soát ngân hàng.
+•	Tạo báo cáo tài chính định kỳ.
+•	Phân tích dòng tiền, chi phí, lợi nhuận.
+•	Hỗ trợ kiểm tra sai sót, gợi ý điều chỉnh.
+________________________________________
+8. AI Agent cho Bộ phận Hành Chính – Văn Phòng
+Mục tiêu: Hỗ trợ vận hành trơn tru các hoạt động nội bộ.
+Chức năng chi tiết:
+•	Quản lý đặt phòng họp, lịch làm việc, chấm công.
+•	Gợi ý văn bản hành chính (tờ trình, thông báo...).
+•	Theo dõi và nhắc nhở các công việc định kỳ.
+•	Phân tích dữ liệu sử dụng văn phòng (điện, nước, tài nguyên).
+•	Trả lời câu hỏi nội bộ 24/7 (chatbot).
